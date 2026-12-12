@@ -1,0 +1,20 @@
+# Node / TypeScript
+node_modules/
+backend/node_modules/
+frontend/node_modules/
+backend/dist/
+frontend/dist/
+npm-debug.log*
+*.tsbuildinfo
+
+# SQLite local files
+*.db
+*.db-wal
+*.db-shm
+*.sqlite
+
+# Environment / OS
+.env
+.env.*
+.DS_Store
+Thumbs.db
